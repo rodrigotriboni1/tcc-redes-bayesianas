@@ -4,7 +4,6 @@ Copyright (c) 2026 Rodrigo Mialichi Triboni
 
 Estes materiais são licenciados sob a **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**:
 
-- `monografia/` (texto, tabelas e figuras da monografia, referências e materiais da defesa);
 - `docs/` (documentação do projeto);
 - `resultados/` (tabelas e figuras geradas pelos scripts);
 - `PLANO.md`.
