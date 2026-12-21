@@ -1,8 +1,27 @@
 # TCC: redes bayesianas e utilidade esperada
 
+[![Reprodução](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/actions/workflows/reproducao.yml/badge.svg)](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/actions/workflows/reproducao.yml)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+![pgmpy 1.1.2](https://img.shields.io/badge/pgmpy-1.1.2-blue)
+[![Licença MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-green)](LICENSE)
+
 Trabalho de conclusão de curso de Rodrigo Mialichi Triboni (Engenharia de Controle e Automação, UFU).
 
 Uma rede bayesiana estima a probabilidade de um crédito ser ruim, e uma camada de utilidade esperada escolhe a ação: aprovar, rejeitar ou encaminhar para análise manual. Os dados são o South German Credit (1000 créditos). O experimento é um conjunto de scripts Python que leem CSV e gravam tabelas e figuras, sem servidor nem banco de dados. O painel em `frontend/` só mostra os resultados já gerados.
+
+## Em resumo
+
+Em vez de aprovar quem fica abaixo de um corte fixo de risco, o modelo estima a probabilidade de calote e uma matriz de utilidade decide a ação. Isso gera limiares explícitos (aprovar abaixo de 0,10, rejeitar acima de 0,60, análise manual no meio) que qualquer pessoa refaz a partir da matriz.
+
+No teste final (200 créditos, aberto uma única vez):
+
+- **Decisão:** com o TAN, a política de três ações teve utilidade média de 17,5 contra −5,0 do corte 0,5. Diferença pareada de 22,5 (IC 95%: 9,2 a 37,2); 60 casos mudaram de ação.
+- **Risco:** Naive Bayes, TAN e regressão logística ficaram a menos de 0,03 de ROC-AUC entre si (cerca de 0,71 a 0,73). Nenhum vencedor.
+- **Ressalva:** a matriz é demonstrativa e a base não registra o que aconteceria nas ações não tomadas. É uma simulação metodológica, não a validação de uma política real.
+
+![Ação escolhida por utilidade esperada em função da perda e do custo da análise](resultados/sensibilidade.png)
+
+Como a fronteira entre aprovar, analisar e rejeitar se move quando mudam a perda de um calote e o custo da análise manual.
 
 ## O que o experimento faz
 
