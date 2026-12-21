@@ -3,7 +3,7 @@
 Não altera o arquivo bruto. Uso, a partir da raiz do repositório:
   uv run python codigo/preparar_sgc.py
 
-Depois de gerado, teste.csv só é lido no teste final (PLANO.md, passo 10).
+Depois de gerado, teste.csv só é lido no teste final.
 """
 import csv
 import hashlib

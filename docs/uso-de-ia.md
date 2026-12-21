@@ -31,6 +31,8 @@ Usar somente dados públicos ou material que possa ser compartilhado com a ferra
 
 Manter um registro resumido dos usos relevantes para transparência e reprodução. Não é necessário guardar conversas inteiras quando uma descrição objetiva da tarefa, ferramenta e validação for suficiente.
 
+Este registro cita arquivos de planejamento que já não estão na pasta (`PLANO.md`, `AGENTS.md`, critérios de aceite). Eles continuam no [histórico](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/tree/9bbeacf), no commit `9bbeacf`.
+
 | Data | Ferramenta/versão | Tarefa | O que foi aproveitado | Como foi validado | Arquivo/resultado |
 |---|---|---|---|---|---|
 | 15/11/2026 | Subagente de IA (modelo não registrado) | Levantamento de critérios de aceite e redação das sete issues | `docs/criterios-de-aceite.md` e `docs/issues/` | O autor aceitou as propostas D1 a D11 em bloco; o documento diz que os pontos marcados "conferido" foram reexecutados. O `teste.csv` não foi aberto | `docs/criterios-de-aceite.md`, `docs/issues/` |

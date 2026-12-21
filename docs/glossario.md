@@ -6,7 +6,7 @@ Termos do trabalho e dicionário das variáveis da base. Escrito em português s
 
 São 20 variáveis mais o alvo. `record_id` é só identificador e sai antes de qualquer chamada ao `pgmpy`.
 
-**Atenção: a tradução abaixo foi escrita de memória.** Só os nomes marcados com ✔ aparecem no `PLANO.md`, nos critérios ou no código com o significado que o texto dá. Antes de citar na monografia, confira cada linha no dicionário `codetable.txt`, em `dados/brutos/`. O agente não pode abrir essa pasta (regra 1 do `AGENTS.md`), então a conferência é do autor. Os códigos numéricos de cada categoria não estão neste arquivo pelo mesmo motivo.
+**Atenção: a tradução abaixo foi escrita de memória.** Só os nomes marcados com ✔ aparecem nos documentos do projeto ou no código com o significado que o texto dá. Antes de citar na monografia, confira cada linha no dicionário `codetable.txt`, em `dados/brutos/`. Os códigos numéricos de cada categoria estão nesse dicionário, não aqui.
 
 | Nome no código | Tradução provável | Tipo | Conferido |
 |---|---|---|---|

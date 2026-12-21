@@ -4,8 +4,6 @@
 confere existir. Nenhuma checagem exige valor de resultado: um modelo ruim, mas
 programado corretamente, passa. Linhas "AVISO:" informam o autor e não reprovam.
 
-Critérios em docs/criterios-de-aceite.md.
-
 Uso:
   python factory/verificar_saidas.py <raiz>
 onde <raiz> contém codigo/, config/, dados/processados/dev.csv e resultados/.

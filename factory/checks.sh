@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# Checagens deste repositório. Sai com 0 só quando o ramo está pronto para revisão.
+# Checagens deste repositório. Sai com 0 só quando tudo confere.
 #
-# O gate roda este arquivo a partir da cópia principal, com a pasta de trabalho
-# no ramo do job. Regras em AGENTS.md e docs/criterios-de-aceite.md (seção 5).
+# Rode a partir da raiz do repositório.
 #
 # Cada bloco só roda se o script correspondente já existir, então o arquivo
 # serve da issue 01 à 07 sem mudar. Os scripts rodam numa pasta temporária que
