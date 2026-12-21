@@ -132,7 +132,6 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 | `config/` | matriz de utilidade (`utilidade.json`) |
 | `dados/` | base South German Credit e a divisão em dev e teste |
 | `resultados/` | tabelas e figuras geradas, commitadas junto com o código |
-| `monografia/` | texto da monografia, referências e slides da defesa |
 | `docs/` | documentação do projeto |
 | `factory/`, `.claude/` | ferramentas de processo (revisão automática de PRs); não fazem parte do experimento |
 
@@ -153,7 +152,7 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 | Parte | Licença |
 |---|---|
 | `codigo/`, `config/`, `factory/`, `.claude/`, `.github/` e os arquivos da raiz, exceto `PLANO.md` | MIT, em [LICENSE](LICENSE) |
-| `monografia/`, `docs/`, `resultados/` e `PLANO.md` | CC BY 4.0, em [LICENSE-docs.md](LICENSE-docs.md) |
+| `docs/`, `resultados/` e `PLANO.md` | CC BY 4.0, em [LICENSE-docs.md](LICENSE-docs.md) |
 | `dados/` | Não é do autor: mantém a licença da fonte |
 
 Os dados são a base South German Credit (Grömping, 2019), do UCI Machine Learning Repository. Eles não são relicenciados aqui; confira a licença na página da base antes de redistribuí-los e cite a fonte.
