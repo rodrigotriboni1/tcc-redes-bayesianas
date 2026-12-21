@@ -1,6 +1,6 @@
 # Resultados de dev: baseline pré-estudo
 
-Registro descritivo dos resultados gerados só com `dados/processados/dev.csv`. **Baseline pré-estudo:** resultados gerados pelo commit `808330e` de `main` (`git rev-parse --short origin/main` no momento da escrita). Nada aqui usa o teste final.
+Registro descritivo dos resultados gerados só com `dados/processados/dev.csv`. **Baseline pré-estudo:** resultados gerados pelo commit `808330e` (hoje `821a477`) de `main` (`git rev-parse --short origin/main` no momento da escrita). Nada aqui usa o teste final.
 
 Convenções: cada número traz `arquivo` e `coluna` de origem. Frases interpretativas citam a linha da seção 4 de [plano-de-analise.md](plano-de-analise.md) que as autoriza (formato "§4, linha: ..."). Este texto não escolhe modelo nem propõe mudança de modelo, parâmetro, semente, faixa ou variável (`AGENTS.md`, regras 3 e 5). Os valores abaixo são médias e desvios entre as 5 partições; o dev tem 800 casos.
 
