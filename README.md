@@ -5,7 +5,7 @@
 ![pgmpy 1.1.2](https://img.shields.io/badge/pgmpy-1.1.2-blue)
 [![Licença MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-green)](LICENSE)
 
-Trabalho de conclusão de curso de Rodrigo Mialichi Triboni (Engenharia de Controle e Automação, UFU).
+Trabalho de conclusão de curso de Rodrigo Mialichi Triboni (Engenharia de Controle e Automação, UFU). **[Leia o TCC completo (PDF)](docs/TCC.pdf)**.
 
 Uma rede bayesiana estima a probabilidade de um crédito ser ruim, e uma camada de utilidade esperada escolhe a ação: aprovar, rejeitar ou encaminhar para análise manual. Os dados são o South German Credit (1000 créditos). O experimento é um conjunto de scripts Python que leem CSV e gravam tabelas e figuras, sem servidor nem banco de dados.
 
@@ -139,6 +139,7 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 
 | Para | Leia |
 |---|---|
+| O texto completo do trabalho | [docs/TCC.pdf](docs/TCC.pdf) |
 | Como os scripts se encaixam | [docs/arquitetura.md](docs/arquitetura.md) |
 | O que foi decidido, por quê e por quem | [docs/decisoes.md](docs/decisoes.md) |
 | Como cada resultado será lido (escrito antes dos resultados) | [docs/plano-de-analise.md](docs/plano-de-analise.md) |
