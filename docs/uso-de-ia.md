@@ -31,7 +31,7 @@ Usar somente dados públicos ou material que possa ser compartilhado com a ferra
 
 Manter um registro resumido dos usos relevantes para transparência e reprodução. Não é necessário guardar conversas inteiras quando uma descrição objetiva da tarefa, ferramenta e validação for suficiente.
 
-Este registro cita arquivos de planejamento que já não estão na pasta (`PLANO.md`, `AGENTS.md`, critérios de aceite). Eles continuam no [histórico](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/tree/9bbeacf), no commit `9bbeacf`.
+Este registro cita arquivos de planejamento que já não estão na pasta (`PLANO.md`, `AGENTS.md`, critérios de aceite). Eles continuam no [histórico](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/tree/9bbeacf), no commit `9bbeacf`. Os números de PR citados aqui (como o #51) são do repositório anterior, arquivado e privado desde 21/12/2026; a numeração recomeçou neste.
 
 | Data | Ferramenta/versão | Tarefa | O que foi aproveitado | Como foi validado | Arquivo/resultado |
 |---|---|---|---|---|---|
