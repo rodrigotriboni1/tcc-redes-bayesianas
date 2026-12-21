@@ -5,9 +5,5 @@ docs/livros/
 /factory/jobs/
 /.worktrees/
 
-# Arquivos privados da monografia (não publicar)
-monografia/*.pdf
-monografia/defesa/Parecer*.docx
-monografia/defesa/Resumo_Completo_TCC_Rodrigo.docx
-monografia/defesa/Roteiro_Defesa_Revisado.docx
-monografia/defesa/roteiro-slides.md
+# Monografia fica fora do repositório público
+monografia/
