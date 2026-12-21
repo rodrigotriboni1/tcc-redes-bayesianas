@@ -2,7 +2,9 @@
 
 Uma linha por decisão: o que ficou decidido, por quê, e quem decidiu. Serve para responder à banca "por que foi feito assim" sem depender de memória.
 
-Fontes: [PLANO.md](../PLANO.md) (itens 4, 5 e 10) e [criterios-de-aceite.md](criterios-de-aceite.md) (D1 a D11). Este arquivo não cria decisão: copia o que já está escrito. Onde o motivo não foi registrado em nenhum arquivo, a coluna diz **motivo não registrado**; preencha antes da defesa.
+Fontes: [PLANO.md](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/blob/9bbeacf/PLANO.md) (itens 4, 5 e 10) e [criterios-de-aceite.md](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/blob/9bbeacf/docs/criterios-de-aceite.md) (D1 a D11). Este arquivo não cria decisão: copia o que já está escrito. Onde o motivo não foi registrado em nenhum arquivo, a coluna diz **motivo não registrado**; preencha antes da defesa.
+
+Este registro cita arquivos de planejamento que já não estão na pasta (`PLANO.md`, `AGENTS.md`, critérios de aceite). Eles continuam no [histórico](https://github.com/rodrigotriboni1/tcc-redes-bayesianas/tree/9bbeacf), no commit `9bbeacf`.
 
 Quem decidiu:
 - **Autor**: Rodrigo, em nome próprio.

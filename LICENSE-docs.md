@@ -5,8 +5,7 @@ Copyright (c) 2026 Rodrigo Mialichi Triboni
 Estes materiais são licenciados sob a **Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)**:
 
 - `docs/` (documentação do projeto);
-- `resultados/` (tabelas e figuras geradas pelos scripts);
-- `PLANO.md`.
+- `resultados/` (tabelas e figuras geradas pelos scripts).
 
 Texto legal completo: <https://creativecommons.org/licenses/by/4.0/legalcode.pt>
 Resumo: <https://creativecommons.org/licenses/by/4.0/deed.pt-br>

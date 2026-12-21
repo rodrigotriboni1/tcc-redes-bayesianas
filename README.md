@@ -133,26 +133,24 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 | `dados/` | base South German Credit e a divisão em dev e teste |
 | `resultados/` | tabelas e figuras geradas, commitadas junto com o código |
 | `docs/` | documentação do projeto |
-| `factory/`, `.claude/` | ferramentas de processo (revisão automática de PRs); não fazem parte do experimento |
+| `factory/` | `checks.sh`, que refaz tudo e compara com `resultados/` |
 
 ## Documentos
 
 | Para | Leia |
 |---|---|
-| Pergunta, algoritmos, pastas e passos | [PLANO.md](PLANO.md) |
-| Passo a passo completo de reprodução | [docs/reproduzir.md](docs/reproduzir.md) |
 | Como os scripts se encaixam | [docs/arquitetura.md](docs/arquitetura.md) |
 | O que foi decidido, por quê e por quem | [docs/decisoes.md](docs/decisoes.md) |
 | Como cada resultado será lido (escrito antes dos resultados) | [docs/plano-de-analise.md](docs/plano-de-analise.md) |
 | Termos e dicionário das variáveis | [docs/glossario.md](docs/glossario.md) |
-| Regras de quem escreve código aqui | [AGENTS.md](AGENTS.md) |
+| Como a IA foi usada no trabalho | [docs/uso-de-ia.md](docs/uso-de-ia.md) |
 
 ## Licença
 
 | Parte | Licença |
 |---|---|
-| `codigo/`, `config/`, `factory/`, `.claude/`, `.github/` e os arquivos da raiz, exceto `PLANO.md` | MIT, em [LICENSE](LICENSE) |
-| `docs/`, `resultados/` e `PLANO.md` | CC BY 4.0, em [LICENSE-docs.md](LICENSE-docs.md) |
+| `codigo/`, `config/`, `factory/`, `.github/` e os arquivos da raiz | MIT, em [LICENSE](LICENSE) |
+| `docs/` e `resultados/` | CC BY 4.0, em [LICENSE-docs.md](LICENSE-docs.md) |
 | `dados/` | Não é do autor: mantém a licença da fonte |
 
 Os dados são a base South German Credit (Grömping, 2019), do UCI Machine Learning Repository. Eles não são relicenciados aqui; confira a licença na página da base antes de redistribuí-los e cite a fonte.
@@ -164,5 +162,3 @@ Para citar este trabalho, use o nome do autor (Rodrigo Mialichi Triboni), o tít
 - `uv: command not found`: instale o uv (veja Requisitos) e abra um terminal novo.
 - Erro de import do `pgmpy`: o ambiente não está em 1.1.2. Rode `uv sync --frozen` de novo.
 - `bash factory/checks.sh` falha por diferença em `resultados/`: algum script foi rodado com outra versão de dependência ou o arquivo foi editado. Rode `git diff resultados/` para ver qual.
-
-Este repositório substitui os repositórios `lazylabel` e `lazylabel-v2`, que ficam como arquivo.
