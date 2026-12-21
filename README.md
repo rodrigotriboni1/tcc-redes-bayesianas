@@ -7,7 +7,7 @@
 
 Trabalho de conclusão de curso de Rodrigo Mialichi Triboni (Engenharia de Controle e Automação, UFU).
 
-Uma rede bayesiana estima a probabilidade de um crédito ser ruim, e uma camada de utilidade esperada escolhe a ação: aprovar, rejeitar ou encaminhar para análise manual. Os dados são o South German Credit (1000 créditos). O experimento é um conjunto de scripts Python que leem CSV e gravam tabelas e figuras, sem servidor nem banco de dados. O painel em `frontend/` só mostra os resultados já gerados.
+Uma rede bayesiana estima a probabilidade de um crédito ser ruim, e uma camada de utilidade esperada escolhe a ação: aprovar, rejeitar ou encaminhar para análise manual. Os dados são o South German Credit (1000 créditos). O experimento é um conjunto de scripts Python que leem CSV e gravam tabelas e figuras, sem servidor nem banco de dados.
 
 ## Em resumo
 
@@ -133,7 +133,6 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 | `dados/` | base South German Credit e a divisão em dev e teste |
 | `resultados/` | tabelas e figuras geradas, commitadas junto com o código |
 | `monografia/` | texto da monografia, referências e slides da defesa |
-| `frontend/` | painel web só de leitura para a defesa; mostra os resultados já gerados, sem alterar o experimento (`cd frontend && npm install && npm run build && npm run preview`) |
 | `docs/` | documentação do projeto |
 | `factory/`, `.claude/` | ferramentas de processo (revisão automática de PRs); não fazem parte do experimento |
 
@@ -153,7 +152,7 @@ Já foi executado uma única vez, em 17/11/2026, depois do congelamento do códi
 
 | Parte | Licença |
 |---|---|
-| `codigo/`, `config/`, `factory/`, `frontend/`, `.claude/`, `.github/` e os arquivos da raiz, exceto `PLANO.md` | MIT, em [LICENSE](LICENSE) |
+| `codigo/`, `config/`, `factory/`, `.claude/`, `.github/` e os arquivos da raiz, exceto `PLANO.md` | MIT, em [LICENSE](LICENSE) |
 | `monografia/`, `docs/`, `resultados/` e `PLANO.md` | CC BY 4.0, em [LICENSE-docs.md](LICENSE-docs.md) |
 | `dados/` | Não é do autor: mantém a licença da fonte |
 
