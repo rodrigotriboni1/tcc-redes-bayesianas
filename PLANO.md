@@ -130,7 +130,6 @@ dados/
   brutos/
   processados/
 resultados/           tabelas e figuras geradas
-monografia/
 docs/
   proposta/           proposta submetida e apresentação de 15/10/2026
   pesquisa/
@@ -190,7 +189,7 @@ Na coluna "Como conferir", nada exige valor de resultado: critério restringe a 
 | Capítulo | Conteúdo | De onde vem |
 |---|---|---|
 | 1 Introdução | Problema, pergunta, objetivos, limites | Proposta e itens 1 e 2 |
-| 2 Fundamentação | Redes bayesianas, Naive Bayes e TAN, prior, inferência, calibração, utilidade esperada, escore de crédito | Proposta e `monografia/referencias.bib` |
+| 2 Fundamentação | Redes bayesianas, Naive Bayes e TAN, prior, inferência, calibração, utilidade esperada, escore de crédito | Proposta e referências da monografia |
 | 3 Materiais e métodos | Base, divisão, discretização, modelos, validação, métricas, matriz e hipóteses, reprodutibilidade | Itens 4 a 8 |
 | 4.1 Desempenho preditivo | Tabela de métricas e diagrama de calibração | Passos 4 e 10 |
 | 4.2 Evidência incompleta | Queda por variável escondida | Passo 5 |
@@ -202,7 +201,7 @@ Na coluna "Como conferir", nada exige valor de resultado: critério restringe a 
 
 A estrutura é a usual; o modelo exigido pela UFU ainda não foi conferido.
 
-Referências de cada seção: [docs/mapa-de-referencias.md](docs/mapa-de-referencias.md). O arquivo `monografia/referencias.bib` tem 29 entradas; 15 têm algo a conferir (9 sugeridas por IA de memória e marcadas "A CONFERIR", mais 6 com `% VERIFICAR`) e só podem ser citadas depois de conferidas no original; a coluna "Verificar" do mapa diz o que falta em cada uma.
+Referências de cada seção: [docs/mapa-de-referencias.md](docs/mapa-de-referencias.md). O arquivo de referências da monografia tem 29 entradas; 15 têm algo a conferir (9 sugeridas por IA de memória e marcadas "A CONFERIR", mais 6 com `% VERIFICAR`) e só podem ser citadas depois de conferidas no original; a coluna "Verificar" do mapa diz o que falta em cada uma.
 
 ## 10. Decidido em 14/11/2026
 

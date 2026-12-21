@@ -1,4 +1,4 @@
-# Conferência de `monografia/referencias.bib`
+# Conferência das referências
 
 > **Estado atual (17-18/11/2026).** `ankan2015` foi substituída por `ankan2024` (Ankan & Textor, JMLR 25(265)). O `.bib` não tem `edition` em `siddiqi2006` (removido por decisão do autor). `zadrozny2001` e as entradas heckerman/friedman/chow foram atualizadas na 2ª e 3ª conferência. O resumo "26/2/1" abaixo é da 1ª conferência.
 

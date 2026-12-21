@@ -1,6 +1,6 @@
 # Mapa de referências
 
-Liga cada seção da monografia às referências que a sustentam. As chaves são as de `monografia/referencias.bib`.
+Liga cada seção da monografia às referências que a sustentam.
 
 Situação de cada referência:
 
