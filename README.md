@@ -122,7 +122,7 @@ Imprime no terminal as variáveis do caso, P(ruim) de cada modelo, a utilidade e
 
 ## Teste final
 
-Já foi executado uma única vez, em 17/11/2026, depois do congelamento do código (commit `49d77ff`). **Não rode de novo.** O `modelos.py --final` recusa sobrescrever `resultados/predicoes_teste.csv`, e os números da monografia vêm dessa execução.
+Já foi executado uma única vez, em 17/11/2026, depois do congelamento do código (commit `43259ba`; era `49d77ff` antes da reescrita do histórico de 21/12/2026, registrada em [docs/decisoes.md](docs/decisoes.md), seção 1). **Não rode de novo.** O `modelos.py --final` recusa sobrescrever `resultados/predicoes_teste.csv`, e os números da monografia vêm dessa execução.
 
 ## Onde está cada coisa
 
